@@ -38,7 +38,7 @@ gem "bulma-rails", "~> 0.8.0"
 gem 'simple_form', '~> 5.1.0'
 gem 'devise', '~> 4.4'
 gem 'gravatar_image_tag', '~> 1.2'
-gem 'carrierwave', '~> 2.0'
+gem 'carrierwave', '~> 2.2'
 gem 'mini_magick'
 gem "font-awesome-sass", "~> 6.4.2"
 gem 'braintree'
